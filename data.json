@@ -1,0 +1,17 @@
+[
+    {
+    "id":1,
+    "name": "To kill mocking bird",
+    "task": "read chapter 4 - 6",
+    "requirements": "write 3 sentences, mla format"
+    
+     },
+     {
+      "id":2,
+      "name": "All About Love",
+      "task": "read chapter 3 - 6",
+      "requirements": "write 3 sentences, mla format"
+      
+
+     }
+]
