@@ -97,8 +97,8 @@ const StudentAssignmentsPage = () => {
                                 padding: '15px',
                                 marginBottom: '15px',
                                 borderRadius: '2px',
-                                borderBottom:'1px dashed black',
-                            transition: 'transform 0.2s',
+                                border:'1px dotted black',
+                              
                         }}
                     >
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>

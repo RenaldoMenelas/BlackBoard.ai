@@ -34,7 +34,7 @@ const Header = () => {
   };
     return (
         <header>
-        <span style={{ display:'flex', alignItems:'center'}}><PiReadCvLogoDuotone fontSize="20px"/>Grader_Ai</span>
+        <span style={{ display:'flex', alignItems:'center'}}><PiReadCvLogoDuotone fontSize="20px"/>Black|Board.Ai</span>
        
       <ul>
         {role === 'student' && (
@@ -47,10 +47,10 @@ const Header = () => {
 
         {role === 'teacher' && (
           <>
-            <li onClick={() => router.push('/teachers/home')}>Home</li>
-              <li onClick={() => router.push('/teachers/submissions')}>Submissions</li>
+              <li onClick={() => router.push('/teachers/home')}>Home</li>
               <li onClick={() => router.push('/teachers/assignments')}>Assignments</li>
-            <li onClick={() => router.push('/teachers/students')}>Students</li>
+              <li onClick={() => router.push('/teachers/grades')}>grades</li>
+           
           </>
         )}
 

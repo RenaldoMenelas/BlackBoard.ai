@@ -18,16 +18,6 @@ class Class {
         return createClass
     }
 
-   /* static async findAll(userId) {
-        try {
-            const classes = await knex('classes').select('*').where('teacher_id', userId);
-            return classes; // This will return an array of classes belonging to the user with the specified ID
-        } catch (error) {
-            console.error('Failed to fetch classes for user:', error);
-            throw error; // Re-throw the error to handle it further up in the call stack or to allow it to be caught by error handling middleware
-        }
-
-    }*/
     static async findAllByTeacher(teacherId) {
         try {
             const classes = await knex('classes').select('*').where('teacher_id', teacherId);

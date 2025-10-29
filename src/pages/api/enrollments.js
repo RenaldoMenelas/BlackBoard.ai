@@ -16,7 +16,7 @@ export default async (req, res) => {
 
                 const existingEnrollment = await knex('enrollments').where({
                     class_id: classData.id,
-                    student_id: userId // Use student_id instead of user_id
+                    student_id: userId 
                 }).first();
 
                 if (existingEnrollment) {

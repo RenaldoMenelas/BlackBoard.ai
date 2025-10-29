@@ -14,7 +14,7 @@ export default function Assignments() {
 
 
   useEffect(() => {
-    fetch('/api/classes')
+    fetch('/api/teacher/classes')
       .then(response => {
         if (!response.ok) {
           throw new Error('Network response was not ok');
@@ -41,7 +41,7 @@ export default function Assignments() {
 
   const handleAssignmentCreated = (newAssignment) => {
     console.log('Assignment created:', newAssignment);
-    //router.push(`/classes/${selectedClassId}`);
+    
   };
 
   if (isLoading) return <div>Loading...</div>;

@@ -14,7 +14,7 @@ function TeacherHomePage() {
   // Helper function to fetch classes from the server
   const fetchClasses = () => {
     setIsLoading(true); // Start loading
-    fetch('/api/classes')
+    fetch('/api/teacher/classes')
       .then((response) => {
         if (!response.ok) {
           console.error(`Error: ${response.status} - ${response.statusText}`);

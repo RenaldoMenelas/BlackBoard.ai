@@ -1,6 +1,6 @@
-import Class from '../../models/Class';
-import authenticateToken from '../../middleware/authenticateToken';
-import ensureTeacher from '../../middleware/ensureTeacher';
+import Class from '../../../models/Class';
+import authenticateToken from '../../../middleware/authenticateToken';
+import ensureTeacher from '../../../middleware/ensureTeacher';
 import { nanoid } from 'nanoid';
 
 // POST handler
