@@ -1,5 +1,5 @@
-import authenticateToken from '../../middleware/authenticateToken'
-import knex from '../../../db/db';
+import authenticateToken from '../../../middleware/authenticateToken'
+import knex from '../../../../db/db';
 
 export default async (req, res) => {
     authenticateToken(req, res, async () => {

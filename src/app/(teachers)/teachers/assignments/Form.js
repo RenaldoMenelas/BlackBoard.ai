@@ -13,8 +13,7 @@ const Form = ({selectedClassId}) => {
     date: '',
     time: '',
   });
-//keeping track of change input values
-//changing latest input value to be set value
+
 
 const handleChange = (e) => {
   const { name, value } = e.target;

@@ -19,7 +19,7 @@ function CreateClassForm({ isOpen, onClose, onClassCreated }) {
     console.log('Submitting', formData);
   
     try {
-      const response = await fetch('/api/classes', {
+      const response = await fetch('/api/teacher/classes', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -29,7 +29,7 @@ function CreateClassForm({ isOpen, onClose, onClassCreated }) {
   
       if (response.ok) {
         const result = await response.json();
-        console.log('Class created:', result); // Inspect result to confirm data structure
+        console.log('Class created:', result); 
   
         // Construct new class data with fallback values and include the generated code
         const newClassData = {
